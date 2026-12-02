@@ -1,0 +1,18 @@
+# Build caches and local toolchains
+.tools/
+
+# Runtime configs, logs and build artifacts
+dist/*.exe
+dist/*.dll
+dist/*.pdb
+dist/*.lib
+dist/*.log
+dist/*.log.*
+dist/*.json
+dist/*.tmp
+dist/*.broken
+
+# Compiled test binaries
+tests/*.exe
+tests/*.pdb
+tests/*.json
